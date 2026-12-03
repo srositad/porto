@@ -11,3 +11,7 @@ A simple personal portfolio project.
 ## Contributing
 
 Suggestions and improvements are welcome. Open a pull request.
+
+## Usage
+
+Open `index.html` in a browser to view the page.
