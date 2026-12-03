@@ -7,3 +7,7 @@ A simple personal portfolio project.
 - `index.html` – main page
 - `style.css` – styles
 - `main.py` – starter script
+
+## Contributing
+
+Suggestions and improvements are welcome. Open a pull request.
